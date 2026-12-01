@@ -77,7 +77,6 @@ The [Releases](https://github.com/unpins/jpeg-tools/releases) page has standalon
   static-musl) and is skipped on cross targets the build host can't execute;
   the same builds also run all five programs on a test image (encode, decode,
   rotate, comment through a pipe).
-- **Windows:** built with mingw-w64.
 - **RISC-V:** the unused `simdcoverage` build helper (which references an RVV
   intrinsic the port doesn't declare) is dropped; the RVV SIMD in `libjpeg.a` is
   untouched.
